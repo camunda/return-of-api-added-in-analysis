@@ -1,5 +1,8 @@
 # api-added-in-analysis-2
 
+> [!WARNING]
+> **Archived.** This repository is no longer maintained. The version-map builder now lives in camunda/camunda, under [`.github/scripts/x-added-in-version-check/`](https://github.com/camunda/camunda/tree/main/.github/scripts/x-added-in-version-check), where it backs the `x-added-in-version` CI check. Its copy there had already diverged from this one. Make all changes there. See [camunda/camunda#67987](https://github.com/camunda/camunda/issues/67987).
+
 Tracks when each Camunda 8 REST API operation and property was first introduced (and when it was removed), by parsing OpenAPI specs across versions 8.5–8.10. Nested object and array properties are extracted recursively, so the output captures the full request/response schema surface — not just top-level fields.
 
 First install deps:
